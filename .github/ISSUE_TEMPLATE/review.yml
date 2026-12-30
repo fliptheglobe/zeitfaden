@@ -1,0 +1,30 @@
+name: "★ Bewertung / Review"
+description: "Deutsch · English · Español · Italiano · Français"
+title: "[Review] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public feedback. Please keep private notes and personal data out of your review. Danke · Thank you · Gracias · Grazie · Merci"
+  - type: dropdown
+    id: rating
+    attributes:
+      label: "Bewertung · Rating · Puntuación · Voto · Note"
+      options:
+        - "★★★★★"
+        - "★★★★☆"
+        - "★★★☆☆"
+        - "★★☆☆☆"
+        - "★☆☆☆☆"
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: "Erfahrung · Experience · Experiencia · Esperienza · Expérience"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Zeitfaden / macOS"
+      placeholder: "1.2.10 Beta 1 · Apple Silicon"

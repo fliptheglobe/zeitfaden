@@ -1,0 +1,10 @@
+.DS_Store
+*.swift
+*.cs
+*.wav
+*.exe
+*.app/
+.env*
+*.key
+*.p12
+*.json
