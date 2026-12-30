@@ -1,20 +1,23 @@
-# Zeitfaden für Mac
+# Zeitfaden für Mac und Windows
 
-**[↓ Download für macOS · ZIP](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/downloads/Zeitfaden-Mac-Beta.zip)**  ·  [★ Bewertung schreiben](https://github.com/fliptheglobe/zeitfaden/issues/new?template=review.yml)  ·  [Fehler melden](https://github.com/fliptheglobe/zeitfaden/issues/new?template=bug.md)
+**[↓ Windows 11 x64 · ZIP](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/downloads/Zeitfaden-Windows-1.2.1-Standard.zip)**  ·  **[↓ Download für macOS · ZIP](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/downloads/Zeitfaden-Mac-Beta.zip)**  ·  [★ Bewertung schreiben](https://github.com/fliptheglobe/zeitfaden/issues/new?template=review.yml)  ·  [Fehler melden](https://github.com/fliptheglobe/zeitfaden/issues/new?template=bug.md)
 
-Zieh die Uhr in der Menüleiste nach unten. Lass bei der gewünschten Dauer los und tippe eine Notiz ein. Die Erinnerung bleibt sichtbar, bis du sie bestätigst oder auf später verschiebst.
+Zieh die kleine Uhr am Mac nach unten oder unter Windows im Infobereich nach oben. Lass bei der gewünschten Dauer los und tippe eine Notiz ein. Die Erinnerung bleibt sichtbar, bis du sie bestätigst oder auf später verschiebst.
 
 [![Zeitfaden · Zwei Minuten für Tee · 20 Sekunden](media/zeitfaden.jpg)](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/media/tea-de.mp4)
 
-**Kostenlose Beta 1.2.10 · macOS 13+ · Apple Silicon und Intel**<br>
-Die App ist deutschsprachig. Sie speichert Timer lokal und kommt ohne Konto und Werbung aus. Die Beta ist lokal signiert und nicht von Apple notarisiert. macOS kann den Start blockieren. Bitte die Schutzfunktionen aktiviert lassen. Auf Apple Silicon getestet. Die Windows-Version ist noch nicht zum Download freigegeben.
+**Windows 1.2.1 Standard · Windows 11 x64**<br>
+ZIP entpacken und Zeitfaden-Setup.exe öffnen oder die portable App im Ordner Portable starten. Beide Varianten sind unsigniert. Standardton und eigene WAV-Dateien werden unterstützt.
+
+**Kostenlose Mac-Beta 1.2.10 · macOS 13+ · Apple Silicon und Intel**<br>
+Die App ist deutschsprachig. Sie speichert Timer lokal und kommt ohne Konto und Werbung aus. Die Beta ist lokal signiert und nicht von Apple notarisiert. macOS kann den Start blockieren. Bitte die Schutzfunktionen aktiviert lassen. Auf Apple Silicon getestet.
 
 **Free Mac beta · German interface · Local storage · No app account**<br>
-Locally signed, without Apple notarization. macOS may block the app. Keep security protections enabled. Tested on Apple Silicon. No public Windows download yet.
+Locally signed, without Apple notarization. macOS may block the app. Keep security protections enabled. Tested on Apple Silicon. Windows 11 x64 includes an unsigned installer and a portable edition.
 
 ## Erste Schritte · Get started
 
-| Sprache | Installation & Nutzung | Film · 20 s | Demo · 20 s |
+| Sprache | Mac & Windows | Mac · 20 s | Mac · 20 s |
 |---|---|---|---|
 | Deutsch | [Anleitung](docs/de.md) | [Zwei Minuten für Tee](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/media/tea-de.mp4) | [Timer bedienen](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/media/guide-de.mp4) |
 | English | [Quick start](docs/en.md) | [Two minutes for tea](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/media/tea-en.mp4) | [Using timers](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/media/guide-en.mp4) |
@@ -33,7 +36,10 @@ A GitHub account is required to post a public review. Please leave out private n
 
 ## Download prüfen
 
+SHA-256 · Zeitfaden-Windows-1.2.1-Standard.zip<br>
+`f87832311aac3a3c1353245f7a2a6431c1520da2de62457fc6a4c3812cc76c3a`
+
 SHA-256 · Zeitfaden-Mac-Beta.zip<br>
 `7d1525d87086e237594367ab1f98150d1bcc193ee69215e72099e5c1df7bb44b`
 
-Die App darf kostenlos auf dem eigenen Mac genutzt werden. Der Quellcode bleibt privat.
+Die App darf kostenlos auf dem eigenen Computer genutzt werden. Der Quellcode bleibt privat.

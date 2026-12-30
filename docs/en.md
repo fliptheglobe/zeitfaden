@@ -1,4 +1,11 @@
-# Zeitfaden for Mac
+# Zeitfaden · Windows & Mac
+
+## [Windows 11 x64 · 1.2.1 · ZIP](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/downloads/Zeitfaden-Windows-1.2.1-Standard.zip)
+
+Extract the ZIP and quit any running copy. Open Zeitfaden-Setup.exe and choose “Installieren”, or run Portable/Zeitfaden.exe in a writable local folder. Each edition stores its own data. Drag the clock up from the notification area and release. If Windows moves the icon, click it and drag the bronze clock in the list instead. The interface is German. Both executables are unsigned. Respect security restrictions.
+
+## macOS
+
 [Download](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/downloads/Zeitfaden-Mac-Beta.zip) · [Overview](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/media/tea-en.mp4) · [Tutorial](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/media/guide-en.mp4)
 
 ## Set up

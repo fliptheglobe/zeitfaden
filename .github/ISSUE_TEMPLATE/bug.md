@@ -5,7 +5,7 @@ title: "[Bug] "
 ---
 Please omit personal information. Reports are public.
 
-**Zeitfaden / macOS**
+**Zeitfaden / Windows / macOS**
 
 **Steps**
 

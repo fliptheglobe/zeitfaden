@@ -26,5 +26,5 @@ body:
   - type: input
     id: version
     attributes:
-      label: "Zeitfaden / macOS"
-      placeholder: "1.2.10 Beta 1 · Apple Silicon"
+      label: "Zeitfaden / Windows / macOS"
+      placeholder: "1.2.1 · Windows 11 / 1.2.10 Beta 1 · macOS"
