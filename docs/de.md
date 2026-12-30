@@ -6,12 +6,14 @@ ZIP vollständig entpacken. Laufende Versionen beenden, Zeitfaden-Setup.exe öff
 
 ## macOS
 
-[Download](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/downloads/Zeitfaden-Mac-Beta.zip) · [Produktfilm](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/media/tea-de.mp4) · [Bedienung](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/media/guide-de.mp4)
+[Download](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/downloads/Zeitfaden-Mac-Beta.zip?v=1.3.0) · [Produktfilm](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/media/tea-de.mp4) · [Bedienung](https://raw.githubusercontent.com/fliptheglobe/zeitfaden/HEAD/media/guide-de.mp4)
 
 ## Einrichten
 1. Ab macOS 13. ZIP entpacken. Eine ältere Zeitfaden-Version beenden. Ziehe **Zeitfaden Beta.app** in «Programme» und öffne sie. Die Uhr erscheint oben in der Menüleiste.
 2. Die kostenlose Beta ist lokal signiert und nicht von Apple notarisiert. Falls macOS den Start blockiert, die Schutzfunktionen eingeschaltet lassen und den Test abbrechen.
 3. Wähle bei Bedarf «Aktivieren» für den Anmeldestart. Er ist optional. Beim ersten Timer kannst du Mitteilungen erlauben. Notizen können darin sichtbar sein.
+
+Zeitfaden folgt der Systemsprache. Unter Zahnrad → Sprache kannst du die Sprache selbst wählen. Ohne passende Systemsprache wird Englisch verwendet.
 
 ## Dein erster Timer
 Ziehe die kleine Uhr in der Menüleiste nach unten. Bei «2 Min.» loslassen, «Tee ziehen lassen» eingeben und Enter drücken. Die Zeit läuft bereits. Ganz zurückziehen bricht den Zug ab.

@@ -27,4 +27,4 @@ body:
     id: version
     attributes:
       label: "Zeitfaden / Windows / macOS"
-      placeholder: "1.2.1 · Windows 11 / 1.2.10 Beta 1 · macOS"
+      placeholder: "1.2.1 · Windows 11 / 1.3.0 Beta · macOS"
